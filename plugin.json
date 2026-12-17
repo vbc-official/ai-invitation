@@ -1,0 +1,18 @@
+{
+  "name": "ai-invitation",
+  "displayName": "AI Invitation (AI-43) — Thiết kế thiệp cưới, sinh nhật và sự kiện",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-invitation",
+  "homepage": "https://github.com/vbc-official/ai-invitation",
+  "description": "Thiết kế thiệp cưới, sinh nhật và sự kiện. Dành cho Người tổ chức sự kiện.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Người dùng cần viết lời mời và bố cục thiệp cưới (Lễ Vu Quy, Lễ Thành Hôn, Lễ Tân Hôn, Tiệc Báo Hỷ)",
+    "Người dùng chuẩn bị thiệp sinh nhật (thôi nôi, sinh nhật bé, tiệc tuổi mới, mừng thọ) hoặc sự kiện doanh nghiệp (khai trương, gala dinner, hội thảo, year-end party)",
+    "Người dùng cần chuyển đổi một mẫu thiệp sang hai phiên bản: bản in giấy (A5/A6, có bù xén bleed) và bản điện tử (thiệp dọc 9:16 gửi Zalo/Messenger hoặc 4:5 đăng Facebook)"
+  ]
+}
