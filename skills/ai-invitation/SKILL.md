@@ -13,6 +13,8 @@ metadata:
 
 # AI Invitation - Thiết Kế Thiệp Cưới, Sinh Nhật & Sự Kiện
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill này giúp biến thông tin sự kiện thô thành bộ nội dung thiệp hoàn chỉnh, đúng nghi thức văn hóa Việt Nam, kèm thông số kỹ thuật in ấn hoặc chia sẻ mạng xã hội (Zalo/Facebook) và prompt tạo họa tiết/phông nền AI.
 
 ## Khi nào kích hoạt (When to Use)
