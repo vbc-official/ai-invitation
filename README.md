@@ -1,6 +1,6 @@
-# AI Invitation (`AI-43`)
+# AI Invitation
 
-> **Thiết kế thiệp cưới, sinh nhật và sự kiện.** — Dành cho **Người tổ chức sự kiện** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Lifestyle`
+> **Thiết kế thiệp cưới, sinh nhật và sự kiện.** - Dành cho **Người tổ chức sự kiện** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Lifestyle`
 
 Thiết kế thiệp cưới, sinh nhật và sự kiện.
 
@@ -15,15 +15,12 @@ Thiết kế thiệp cưới, sinh nhật và sự kiện.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Xác định nghi thức & Xưng hô (Etiquette Alignment):**
-2. **Chuẩn hóa thông tin Thời gian & Địa điểm:**
-3. **Thiết kế Bố cục & Typography (Print vs. Digital):**
-4. **Tạo Prompt Hình Nền AI & Gợi ý Hoàn thiện:**
+1. Lỗi thường gặp cần tránh (Common Pitfalls)
 
 ## Tài liệu bên trong
 
-- [skills/ai-invitation/SKILL.md](./skills/ai-invitation/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-invitation/references/templates.md](./skills/ai-invitation/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-invitation/SKILL.md](./skills/ai-invitation/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-invitation/references/templates.md](./skills/ai-invitation/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -45,5 +42,5 @@ Chép thư mục `skills/ai-invitation/` vào thư mục skills tương ứng (`
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

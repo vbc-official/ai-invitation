@@ -1,4 +1,4 @@
-# Mẫu Thiệp & Ví Dụ Thực Tế — AI Invitation
+# Mẫu Thiệp & Ví Dụ Thực Tế - AI Invitation
 
 Tài liệu này cung cấp các mẫu cấu trúc sao chép nhanh (copy-ready) và một ví dụ hoàn chỉnh bằng tiếng Việt cho thiệp cưới, sinh nhật và sự kiện.
 
@@ -10,11 +10,11 @@ Tài liệu này cung cấp các mẫu cấu trúc sao chép nhanh (copy-ready) 
 ### [MẶT 1 - BÌA THIỆP]
 LỄ THÀNH HÔN / LỄ VU QUY
 [TÊN CHÚ RỂ]  &  [TÊN CÔ DÂU]
-[Ngày Dương Lịch — DD.MM.YYYY]
+[Ngày Dương Lịch - DD.MM.YYYY]
 
 ### [MẶT 2 - NỘI DUNG CHÍNH]
-NHÀ TRAI: Ông [Tên Bố] & Bà [Tên Mẹ] — [Địa chỉ ngắn]
-NHÀ GÁI: Ông [Tên Bố] & Bà [Tên Mẹ] — [Địa chỉ ngắn]
+NHÀ TRAI: Ông [Tên Bố] & Bà [Tên Mẹ] - [Địa chỉ ngắn]
+NHÀ GÁI: Ông [Tên Bố] & Bà [Tên Mẹ] - [Địa chỉ ngắn]
 
 TRÂN TRỌNG KÍNH MỜI: [Tên Khách Mời / Gia Đình]
 Đến dự buổi tiệc chung vui cùng gia đình chúng tôi nhân ngày:
@@ -36,16 +36,16 @@ Sự hiện diện của Quý khách là niềm vinh hạnh cho gia đình chún
 
 ```markdown
 ### [TIÊU ĐỀ NỔI BẬT]
-[TÊN SỰ KIỆN — VD: GALA DINNER 2026 / SINH NHẬT BÉ BÔNG]
-[Tagline ngắn 5–8 từ tạo cảm xúc]
+[TÊN SỰ KIỆN - VD: GALA DINNER 2026 / SINH NHẬT BÉ BÔNG]
+[Tagline ngắn 5-8 từ tạo cảm xúc]
 
 ### [LỜI MỞ]
 [Tên Đơn Vị Tổ Chức / Gia Đình] trân trọng kính mời: [Tên Khách Mời]
 Cùng tham dự buổi tiệc [Tên sự kiện] để cùng nhìn lại hành trình và sẻ chia khoảnh khắc đáng nhớ.
 
 ### [THÔNG TIN CHI TIẾT]
-- Thời gian: [Giờ bắt đầu] — [Ngày/Tháng/Năm]
-- Địa điểm: [Tên địa điểm] — [Địa chỉ]
+- Thời gian: [Giờ bắt đầu] - [Ngày/Tháng/Năm]
+- Địa điểm: [Tên địa điểm] - [Địa chỉ]
 - Chương trình chính:
   + [18:00]: Check-in & Chụp ảnh thảm đỏ
   + [18:30]: Khai mạc & Nghi thức chính
@@ -67,13 +67,13 @@ Cùng tham dự buổi tiệc [Tên sự kiện] để cùng nhìn lại hành t
 > Anh/Chị **Nguyễn Minh Tuấn & Gia Đình**
 >
 > Đến dự buổi tiệc chung vui nhân dịp **Lễ Thành Hôn** của hai con chúng tôi:
-> **TRẦN HOÀNG NAM** (Trưởng nam — Ông Trần Văn Hùng & Bà Lê Thị Lan)
+> **TRẦN HOÀNG NAM** (Trưởng nam - Ông Trần Văn Hùng & Bà Lê Thị Lan)
 > &
-> **PHẠM THẢO VY** (Thứ nữ — Ông Phạm Quốc Bảo & Bà Nguyễn Thu Hà)
+> **PHẠM THẢO VY** (Thứ nữ - Ông Phạm Quốc Bảo & Bà Nguyễn Thu Hà)
 >
 > - **Thời gian:** Đón khách `17:30` | Khai tiệc `18:30`
 > - **Ngày:** Chủ Nhật, `18/10/2026` *(Nhằm ngày 08/09 năm Bính Ngọ)*
-> - **Địa điểm:** Sảnh Diamond, Trung tâm Hội nghị White Palace — 194 Hoàng Văn Thụ, Q. Phú Nhuận, TP.HCM
+> - **Địa điểm:** Sảnh Diamond, Trung tâm Hội nghị White Palace - 194 Hoàng Văn Thụ, Q. Phú Nhuận, TP.HCM
 > - **Dress code:** Kem, Vàng đồng hoặc Xanh ô-liu
 > - **RSVP & Chỉ đường:** Quét mã QR góc dưới bên phải hoặc nhắn Zalo `0909.xxx.xxx` trước `12/10/2026`.
 
