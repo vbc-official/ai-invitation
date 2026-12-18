@@ -1,14 +1,7 @@
 ---
 name: ai-invitation
-description: Thiết kế thiệp cưới, sinh nhật và sự kiện chuẩn nghi thức Việt Nam, tối ưu cả bản in (A5/A6, bleed 3mm) lẫn thiệp điện tử Zalo/Facebook (9:16, 4:5), kèm prompt tạo ảnh nền AI và mã QR Google Maps/RSVP.
-metadata:
-  code: "AI-43"
-  title: "AI Invitation"
-  group: "Dễ lan truyền"
-  priority: null
-  target_users: "Người tổ chức sự kiện"
-  menu_categories: ["Design", "Lifestyle"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Invitation: Thiết kế thiệp cưới, sinh nhật và sự kiện chuẩn nghi thức Việt Nam, tối ưu cả bản in (A5/A6, bleed 3mm) lẫn thiệp điện tử Zalo/Facebook (9:16, 4:5), kèm prompt tạo ảnh nền AI và mã QR Google Maps/RSVP.
 ---
 
 # AI Invitation - Thiết Kế Thiệp Cưới, Sinh Nhật & Sự Kiện
