@@ -51,6 +51,14 @@ Copy `skills/ai-invitation/` into `~/.gemini/config/skills/`, `~/.claude/skills/
 - *"Người dùng chuẩn bị thiệp sinh nhật (thôi nôi, sinh nhật bé, tiệc tuổi mới, mừng thọ) hoặc sự kiện doanh nghiệp (khai trương, gala dinner, hội thảo, year-end party)"*
 - *"Người dùng cần chuyển đổi một mẫu thiệp sang hai phiên bản: bản in giấy (A5/A6, có bù xén bleed) và bản điện tử (thiệp dọc 9:16 gửi Zalo/Messenger hoặc 4:5 đăng Facebook)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Design wedding, birthday, and event invitations
+- **Target Audience:** Event Organizers
+- **Operating Manual:** See [skills/ai-invitation/SKILL.md](./skills/ai-invitation/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-invitation to design wedding, birthday, and event invitations."*
+
 ---
 
 ## License / Giấy phép
